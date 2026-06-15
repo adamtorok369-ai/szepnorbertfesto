@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adatkezelési tájékoztató | Szép Festés</title>
+<meta name="description" content="Szép Festés adatkezelési tájékoztató. Hogyan kezeljük a kapcsolatfelvétel és időpontfoglalás során megadott személyes adatait, a GDPR szerint.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    colors: { brand: { 50:'#FFF4EC',100:'#FFE3CC',300:'#FFB377',500:'#F26B1F',600:'#D9551A',700:'#A33D11',ink:'#1B1410' } },
+    fontFamily: { display:['"Bricolage Grotesque"','sans-serif'], sans:['Inter','sans-serif'] }
+  }}}
+</script>
+<style>
+  body{font-family:'Inter',sans-serif;color:#1B1410;background:#FFFBF7}
+  h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em}
+  .prose p{margin-bottom:1rem;line-height:1.7;color:rgba(27,20,16,.8)}
+  .prose h2{font-size:1.4rem;font-weight:700;margin:2.25rem 0 .75rem}
+  .prose h3{font-size:1.1rem;font-weight:700;margin:1.25rem 0 .5rem}
+  .prose ul{list-style:disc;padding-left:1.4rem;margin-bottom:1rem;color:rgba(27,20,16,.8);line-height:1.7}
+  .prose li{margin-bottom:.4rem}
+  .prose table{width:100%;border-collapse:collapse;margin-bottom:1.5rem;font-size:.92rem}
+  .prose th,.prose td{border:1px solid #FFE3CC;padding:8px 10px;text-align:left;vertical-align:top}
+  .prose th{background:#FFF4EC;font-weight:700}
+  .fill{background:#FFE3CC;padding:1px 8px;border-radius:6px;font-weight:600;color:#A33D11}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="border-b border-brand-100">
+  <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-display font-bold text-lg">
+      <span class="inline-block w-8 h-8 rounded-lg bg-brand-500"></span>
+      Szép Festés
+    </a>
+    <a href="index.html" class="text-sm font-semibold text-brand-500 hover:text-brand-700">← Vissza a főoldalra</a>
+  </div>
+</header>
+
+<main class="max-w-3xl mx-auto px-4 py-12 prose">
+  <p class="text-xs font-bold tracking-[0.2em] text-brand-500 uppercase mb-2">Adatvédelem</p>
+  <h1 class="text-4xl font-extrabold mb-2">Adatkezelési tájékoztató</h1>
+  <p class="text-brand-ink/60 mb-8">Hatályos: <span id="today"></span>. Jelen tájékoztató az Európai Parlament és a Tanács (EU) 2016/679 rendelete (GDPR) és az információs önrendelkezési jogról szóló 2011. évi CXII. törvény alapján készült.</p>
+
+  <h2>1. Az adatkezelő</h2>
+  <p>
+    <strong>Név:</strong> Szép Norbert egyéni vállalkozó<br>
+    <strong>Székhely:</strong> <span class="fill">[KITÖLTENDŐ: cím]</span><br>
+    <strong>Telefon:</strong> <a href="tel:+36702395748" class="text-brand-600 font-semibold">+36 70 239 5748</a><br>
+    <strong>E mail:</strong> <a href="mailto:lidocont@gmail.com" class="text-brand-600 font-semibold">lidocont@gmail.com</a>
+  </p>
+
+  <h2>2. A kezelt adatok köre, célja és jogalapja</h2>
+  <p>A weboldalon keresztül az alábbi személyes adatokat kezeljük, kizárólag az Ön által önkéntesen megadott esetben:</p>
+  <table>
+    <tr><th>Adat</th><th>Cél</th><th>Jogalap</th></tr>
+    <tr><td>Név</td><td>Kapcsolatfelvétel, megszólítás</td><td>Hozzájárulás (GDPR 6. cikk (1) a), illetve szerződéskötés előkészítése (6. cikk (1) b)</td></tr>
+    <tr><td>Telefonszám</td><td>Visszahívás, időpont egyeztetés</td><td>Hozzájárulás / szerződés előkészítése</td></tr>
+    <tr><td>E mail cím</td><td>Árajánlat, visszajelzés küldése</td><td>Hozzájárulás / szerződés előkészítése</td></tr>
+    <tr><td>Település, üzenet</td><td>Felmérés és árajánlat elkészítése</td><td>Hozzájárulás</td></tr>
+  </table>
+  <p>Az adatok megadása önkéntes. A hozzájárulását bármikor visszavonhatja a fenti elérhetőségeken; ez nem érinti a visszavonás előtti adatkezelés jogszerűségét.</p>
+
+  <h2>3. Az adatkezelés időtartama</h2>
+  <p>A kapcsolatfelvétel során megadott adatokat az ügy elintézéséig, illetve a hozzájárulás visszavonásáig kezeljük. Szerződéskötés esetén a számviteli bizonylatokat a jogszabályi kötelezettség szerint (Számviteli tv. alapján 8 évig) őrizzük.</p>
+
+  <h2>4. Adatfeldolgozók, továbbítás</h2>
+  <p>Adatait bizalmasan kezeljük, harmadik félnek nem adjuk el. Az alábbi adatfeldolgozók működhetnek közre a szolgáltatás biztosításában:</p>
+  <ul>
+    <li><strong>Tárhely / weboldal szolgáltató:</strong> <span class="fill">[KITÖLTENDŐ: szolgáltató neve]</span> a weboldal üzemeltetéséhez.</li>
+    <li><strong>Időpontfoglaló és ügyfélkezelő rendszer:</strong> <span class="fill">[KITÖLTENDŐ: pl. GoHighLevel / GHL]</span> az űrlapon megadott adatok fogadásához és az időpontok kezeléséhez.</li>
+    <li><strong>Google (Google Ireland Ltd.):</strong> amennyiben a térkép vagy értékelés funkció aktív, a Google sütiket és kapcsolódó adatokat kezelhet a saját adatvédelmi szabályai szerint.</li>
+  </ul>
+
+  <h2>5. Sütik (cookie-k)</h2>
+  <p>A weboldal a működéséhez szükséges sütiket használ. A látogatáskor megjelenő süti sávon Ön dönthet a nem feltétlenül szükséges (pl. statisztikai, marketing) sütik elfogadásáról. A működéshez szükséges sütik a beállításait és a süti hozzájárulását tárolják, ezek nem igényelnek külön engedélyt.</p>
+  <ul>
+    <li><strong>Szükséges sütik:</strong> az oldal alapműködéséhez (pl. süti döntés megjegyzése).</li>
+    <li><strong>Statisztikai / marketing sütik:</strong> csak az Ön hozzájárulása esetén töltődnek be.</li>
+  </ul>
+  <p>A süti beállításait bármikor módosíthatja a főoldal láblécében található „Süti beállítások" linkre kattintva.</p>
+
+  <h2>6. Az Ön jogai</h2>
+  <p>A GDPR alapján Ön jogosult:</p>
+  <ul>
+    <li>tájékoztatást kérni a kezelt adatairól (hozzáférés joga),</li>
+    <li>az adatai helyesbítését kérni,</li>
+    <li>az adatai törlését kérni („elfeledtetéshez való jog"),</li>
+    <li>az adatkezelés korlátozását kérni,</li>
+    <li>tiltakozni az adatkezelés ellen,</li>
+    <li>élni az adathordozhatósághoz való jogával.</li>
+  </ul>
+  <p>Kérését a fenti e mail címen vagy telefonon jelezheti. Kérését legkésőbb 30 napon belül teljesítjük.</p>
+
+  <h2>7. Jogorvoslat</h2>
+  <p>Amennyiben úgy érzi, hogy adatkezelésünk sérti a jogait, panasszal fordulhat a felügyeleti hatósághoz:</p>
+  <p>
+    <strong>Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)</strong><br>
+    Cím: 1055 Budapest, Falk Miksa utca 9-11.<br>
+    Postacím: 1363 Budapest, Pf. 9.<br>
+    Telefon: +36 1 391 1400<br>
+    E mail: ugyfelszolgalat@naih.hu<br>
+    Web: <a href="https://naih.hu" class="text-brand-600 font-semibold" target="_blank" rel="noopener">naih.hu</a>
+  </p>
+  <p>Jogai megsértése esetén bírósághoz is fordulhat.</p>
+
+  <p class="text-xs text-brand-ink/50 mt-10 pt-6 border-t border-brand-100">© <span id="year"></span> Szép Festés · <a href="impresszum.html" class="text-brand-600 font-semibold">Impresszum</a></p>
+</main>
+
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  document.getElementById('today').textContent=new Date().toLocaleDateString('hu-HU',{year:'numeric',month:'long',day:'numeric'});
+</script>
+</body>
+</html>

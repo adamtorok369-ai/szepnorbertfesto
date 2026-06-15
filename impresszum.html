@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impresszum | Szép Festés</title>
+<meta name="description" content="Szép Festés impresszum és szolgáltatói adatok. Festő mester Pest és Heves megyében.">
+<meta name="robots" content="index, follow">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = { theme: { extend: {
+    colors: { brand: { 50:'#FFF4EC',100:'#FFE3CC',300:'#FFB377',500:'#F26B1F',600:'#D9551A',700:'#A33D11',ink:'#1B1410' } },
+    fontFamily: { display:['"Bricolage Grotesque"','sans-serif'], sans:['Inter','sans-serif'] }
+  }}}
+</script>
+<style>
+  body{font-family:'Inter',sans-serif;color:#1B1410;background:#FFFBF7}
+  h1,h2,h3{font-family:'Bricolage Grotesque',sans-serif;letter-spacing:-0.02em}
+  .prose p{margin-bottom:1rem;line-height:1.7;color:rgba(27,20,16,.8)}
+  .prose h2{font-size:1.4rem;font-weight:700;margin:2rem 0 .75rem}
+  .fill{background:#FFE3CC;padding:1px 8px;border-radius:6px;font-weight:600;color:#A33D11}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="border-b border-brand-100">
+  <div class="max-w-3xl mx-auto px-4 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 font-display font-bold text-lg">
+      <span class="inline-block w-8 h-8 rounded-lg bg-brand-500"></span>
+      Szép Festés
+    </a>
+    <a href="index.html" class="text-sm font-semibold text-brand-500 hover:text-brand-700">← Vissza a főoldalra</a>
+  </div>
+</header>
+
+<main class="max-w-3xl mx-auto px-4 py-12 prose">
+  <p class="text-xs font-bold tracking-[0.2em] text-brand-500 uppercase mb-2">Jogi információ</p>
+  <h1 class="text-4xl font-extrabold mb-2">Impresszum</h1>
+  <p class="text-brand-ink/60 mb-8">A szolgáltató adatai az elektronikus kereskedelmi szolgáltatásokról szóló 2001. évi CVIII. törvény alapján.</p>
+
+  <h2>A szolgáltató</h2>
+  <p>
+    <strong>Név:</strong> Szép Norbert egyéni vállalkozó<br>
+    <strong>Szolgáltatás:</strong> festés, mázolás, glettelés, tapétázás<br>
+    <strong>Székhely:</strong> <span class="fill">[KITÖLTENDŐ: irányítószám, település, utca, házszám]</span><br>
+    <strong>Nyilvántartási szám (egyéni vállalkozó):</strong> <span class="fill">[KITÖLTENDŐ]</span><br>
+    <strong>Adószám:</strong> <span class="fill">[KITÖLTENDŐ]</span>
+  </p>
+
+  <h2>Elérhetőség</h2>
+  <p>
+    <strong>Telefon:</strong> <a href="tel:+36702395748" class="text-brand-600 font-semibold">+36 70 239 5748</a><br>
+    <strong>E mail:</strong> <a href="mailto:lidocont@gmail.com" class="text-brand-600 font-semibold">lidocont@gmail.com</a><br>
+    <strong>Munkavégzési terület:</strong> Pest és Heves megye (Hatvan, Gyöngyös, Budapest, Gödöllő, Aszód és környékük)
+  </p>
+
+  <h2>Tárhelyszolgáltató</h2>
+  <p>
+    <strong>Megnevezés:</strong> <span class="fill">[KITÖLTENDŐ: a tárhely / weboldal szolgáltató neve, pl. a publikáláshoz használt platform]</span><br>
+    <strong>Elérhetőség:</strong> <span class="fill">[KITÖLTENDŐ: szolgáltató címe, e mail címe]</span>
+  </p>
+
+  <h2>Szerzői jog</h2>
+  <p>A weboldalon megjelenő tartalmak (szövegek, képek, logó) szerzői jogi védelem alatt állnak. Engedély nélküli felhasználásuk tilos.</p>
+
+  <h2>Panaszkezelés</h2>
+  <p>A szolgáltatással kapcsolatos észrevételeit a fenti telefonszámon vagy e mail címen jelezheti. Fogyasztói jogvita esetén a lakóhely szerint illetékes békéltető testülethez fordulhat.</p>
+
+  <p class="text-xs text-brand-ink/50 mt-10 pt-6 border-t border-brand-100">© <span id="year"></span> Szép Festés. Az adatkezelésről részletesen az <a href="adatkezeles.html" class="text-brand-600 font-semibold">Adatkezelési tájékoztatóban</a> olvashat.</p>
+</main>
+
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

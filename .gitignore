@@ -1,0 +1,29 @@
+# Fejlesztői / belső fájlok — ezek NE kerüljenek fel a publikus oldalra
+GHL-feltoltendo/
+*-utmutato.md
+google-cegem-utmutato.md
+logo-preview.html
+logo-szin-preview.html
+
+# Nem használt logó-variációk és próbafájlok
+images/logo-v1-wordmark.svg
+images/logo-v2-roller.svg
+images/logo-v3-drip.svg
+images/logo-v4-monogram.svg
+images/logo-v5-brush.svg
+images/logo-light.svg
+images/logo-mark.svg
+images/logo-vertical.svg
+images/logo.svg
+images/szepfestes-logo.svg
+images/szepfestes-mark.svg
+images/szepfestes-stacked.svg
+images/norbi-avatar.svg
+images/logo-eredeti.png
+images/szep-norbert-portre.jpg
+images/IMG_1597.JPG
+images/IMG_3714.jpeg
+
+# Rendszerfájlok
+Thumbs.db
+.DS_Store
