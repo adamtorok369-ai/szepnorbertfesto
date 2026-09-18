@@ -11,7 +11,6 @@
 <meta name="geo.region" content="HU">
 <meta name="geo.placename" content="Hatvan, Gyöngyös, Budapest, Gödöllő, Aszód">
 
-<!-- BIZTONSÁGI FEJLÉCEK (meta szinten, GHL kompatibilis) -->
 <meta http-equiv="X-Content-Type-Options" content="nosniff">
 <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
 <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
@@ -130,7 +129,6 @@
 
 <body class="antialiased">
 
-<!-- TOP CALL BAR -->
 <div class="bg-brand-ink text-white text-sm">
   <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
     <span class="opacity-90">Pest és Heves megye festő szakembere. 40 év tapasztalat, garanciával.</span>
@@ -140,7 +138,6 @@
   </div>
 </div>
 
-<!-- NAV -->
 <header class="sticky top-0 z-50 bg-white/85 backdrop-blur border-b border-brand-100">
   <nav class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <a href="#" class="flex items-center gap-2" aria-label="Szép Festés főoldal">
@@ -149,12 +146,10 @@
     <ul class="hidden md:flex items-center gap-7 text-sm font-medium text-brand-ink/80">
       <li><a href="#szolgaltatasok" class="hover:text-brand-500">Szolgáltatások</a></li>
       <li><a href="#galeria" class="hover:text-brand-500">Galéria</a></li>
-      <li><a href="#velemenyek" class="hover:text-brand-500">Vélemények</a></li>
       <li><a href="#blog" class="hover:text-brand-500">Blog</a></li>
       <li><a href="#foglalas" class="hover:text-brand-500">Időpontfoglalás</a></li>
       <li><a href="#kapcsolat" class="hover:text-brand-500">Kapcsolat</a></li>
     </ul>
-    <!-- Hívás gomb: mobilon kompakt (csak ikon + szám), nagyobb kijelzőn teljes -->
     <a href="tel:+36702395748" aria-label="Hívás most: +36 70 239 5748" class="inline-flex cursor-pointer items-center gap-2 bg-brand-500 hover:bg-brand-600 text-white font-semibold px-3 sm:px-4 py-2.5 rounded-lg transition-colors text-sm">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
       <span class="hidden sm:inline">Hívás most</span>
@@ -163,20 +158,16 @@
   </nav>
 </header>
 
-<!-- HERO -->
 <section class="relative overflow-hidden bg-[#FBF3E8]">
   <div class="max-w-7xl mx-auto px-4 pt-10 md:pt-16 pb-16 relative">
 
-    <!-- HERO STAGE: nagy felirat teljes szélességben, Norbi felül -->
     <div class="relative pt-2 md:pt-6 pb-6 min-h-[640px] md:min-h-[820px]">
 
-      <!-- BIG BACKGROUND WORD: teljes szélesség, MÖGÖTT mindennek -->
       <div aria-hidden="true" class="absolute inset-x-0 top-0 md:top-2 text-center pointer-events-none select-none z-0">
         <span class="block font-display font-extrabold leading-[0.78] text-[#E8C690] whitespace-nowrap" style="font-size:clamp(90px, 20vw, 300px); letter-spacing:0.04em; transform:scaleX(1.25); transform-origin:center top;">FESTŐ</span>
         <span class="block font-display font-extrabold leading-[0.78] text-[#E8C690] whitespace-nowrap" style="font-size:clamp(90px, 20vw, 300px); letter-spacing:0.04em; transform:scaleX(1.25); transform-origin:center top; margin-top:-1vw;">MESTER</span>
       </div>
 
-      <!-- NORBI: a feje a FESTŐ felirat tetejére igazítva -->
       <div class="absolute inset-x-0 top-[10px] md:top-[20px] z-10 pointer-events-none">
         <img
           src="images/szep-norbert-portre.png"
@@ -185,10 +176,8 @@
           class="block mx-auto w-full max-w-[340px] md:max-w-[500px] h-auto md:h-[560px] object-contain rounded-b-[3rem] drop-shadow-[0_25px_35px_rgba(27,20,16,0.18)]">
       </div>
 
-      <!-- ALSÓ SOR: bal szöveg, jobb review badge — a fő tartalmat NEM takarja a felirat -->
       <div class="relative z-20 grid md:grid-cols-12 gap-6 items-end pt-[475px] md:pt-[560px]">
 
-        <!-- LEFT: heading + CTA -->
         <div class="md:col-span-5 lg:col-span-4 text-center md:text-left">
           <h1 class="font-display font-extrabold text-3xl md:text-4xl lg:text-5xl leading-[0.95] mb-4">
             Tiszta falak,<br>
@@ -209,10 +198,8 @@
           </div>
         </div>
 
-        <!-- spacer center -->
         <div class="hidden md:block md:col-span-2 lg:col-span-4"></div>
 
-        <!-- RIGHT: review badge + helper -->
         <div class="md:col-span-5 lg:col-span-4 flex flex-col gap-4 items-center md:items-end">
           <div class="bg-white rounded-2xl shadow-xl px-5 py-4 border border-brand-100 w-fit">
             <div class="flex items-center gap-3 mb-2">
@@ -221,7 +208,7 @@
                 <div class="w-9 h-9 rounded-full bg-brand-500 border-2 border-white"></div>
                 <div class="w-9 h-9 rounded-full bg-brand-ink border-2 border-white grid place-items-center text-white text-xs font-bold">+</div>
               </div>
-              <div class="text-yellow-500">★★★★★</div>
+              
             </div>
             <div class="text-sm font-semibold leading-tight">
               40 év szakmai<br>tapasztalat a háta mögött.
@@ -240,7 +227,6 @@
       </div>
     </div>
 
-    <!-- TRUST STRIP -->
     <div class="relative z-10 grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 pt-8 border-t border-brand-ink/10">
       <div class="text-center md:text-left">
         <div class="font-display font-extrabold text-2xl md:text-3xl text-brand-500">40 év</div>
@@ -263,7 +249,6 @@
   </div>
 </section>
 
-<!-- MARQUEE -->
 <section class="bg-brand-ink text-white py-6 overflow-hidden border-y border-brand-700">
   <div class="marquee whitespace-nowrap font-display text-3xl md:text-5xl font-extrabold uppercase">
     <span>Festés</span><span class="text-brand-500">●</span>
@@ -279,7 +264,6 @@
   </div>
 </section>
 
-<!-- SERVICES -->
 <section id="szolgaltatasok" class="py-20 md:py-28">
   <div class="max-w-7xl mx-auto px-4">
     <div class="text-center max-w-2xl mx-auto mb-14">
@@ -328,7 +312,6 @@
   </div>
 </section>
 
-<!-- GALLERY -->
 <section id="galeria" class="py-20 md:py-28 bg-brand-50">
   <div class="max-w-7xl mx-auto px-4">
     <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
@@ -339,7 +322,6 @@
       <p class="max-w-md text-brand-ink/70">Néhány válogatott fotó az elmúlt évek projektjeiből. Lakásfestéstől a dekorfalakig, családi házaktól az üzlethelyiségekig.</p>
     </div>
 
-    <!-- Galéria a Norbi által küldött referencia fotókból. Új képet az images mappába másolva tudsz tenni -->
     <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
       <button type="button" data-lightbox="images/IMG_1594.jpeg" data-caption="Belső festés referencia, Heves megye" class="cursor-pointer gallery-item aspect-[3/4] rounded-2xl overflow-hidden block bg-brand-100 border-0 p-0">
         <img src="images/IMG_1594.jpeg" alt="Belső festés referencia, Heves megye" loading="lazy" class="w-full h-full object-cover">
@@ -387,7 +369,6 @@
   </div>
 </section>
 
-<!-- EXPERIENCE BANNER -->
 <section class="py-16 md:py-24 bg-brand-50">
   <div class="max-w-5xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
     <div class="text-center md:text-left">
@@ -423,7 +404,6 @@
   </div>
 </section>
 
-<!-- BOOKING -->
 <section id="foglalas" class="py-20 md:py-28 bg-gradient-to-br from-brand-500 to-brand-700 text-white relative overflow-hidden">
   <div class="absolute inset-0 opacity-10" style="background-image:radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 24px 24px;"></div>
   <div class="max-w-5xl mx-auto px-4 relative">
@@ -434,12 +414,7 @@
     </div>
 
     <div class="bg-white text-brand-ink rounded-3xl p-6 md:p-10 shadow-2xl">
-      <!-- GHL widget placeholder: cseréld ezt a GHL Calendar embed kódjára -->
-      <div id="ghl-calendar-embed" class="rounded-xl border-2 border-dashed border-brand-300 p-4 mb-6 text-center text-sm text-brand-ink/60">
-        GHL naptár widget helye. Cserélje ki ezt a div-et a GHL Calendar embed kódra.
-      </div>
-
-      <form action="#" method="post" class="grid md:grid-cols-2 gap-4">
+<form action="#" method="post" id="ajanlat-urlap" class="grid md:grid-cols-2 gap-4">
         <div>
           <label for="nev" class="block text-sm font-semibold mb-1.5">Név</label>
           <input id="nev" name="nev" type="text" required class="w-full px-4 py-3 rounded-xl border border-brand-100 focus:border-brand-500 focus:outline-none focus:ring-2 focus:ring-brand-100">
@@ -479,11 +454,11 @@
         </div>
         <p class="md:col-span-2 text-xs text-brand-ink/55 text-center">Az űrlap elküldésével hozzájárul, hogy felvegyük Önnel a kapcsolatot. Adatait bizalmasan kezeljük, részletek az <a href="adatkezeles.html" class="text-brand-600 font-semibold underline">adatkezelési tájékoztatóban</a>.</p>
       </form>
+      <p id="urlap-kesz" class="mt-4 text-sm text-center text-brand-ink/75" hidden>Megnyílt a levelezője egy előre kitöltött levéllel. Kérjük, küldje el, vagy hívjon közvetlenül: <a href="tel:+36702395748" class="font-semibold text-brand-600">+36 70 239 5748</a></p>
     </div>
   </div>
 </section>
 
-<!-- AREA -->
 <section class="py-20 md:py-24">
   <div class="max-w-5xl mx-auto px-4 text-center">
     <p class="text-xs font-bold tracking-[0.2em] text-brand-500 uppercase mb-3">Ahol dolgozom</p>
@@ -508,7 +483,6 @@
   </div>
 </section>
 
-<!-- GOOGLE MAP -->
 <section id="terkep" class="py-16 md:py-20 bg-white">
   <div class="max-w-7xl mx-auto px-4">
     <div class="text-center max-w-2xl mx-auto mb-10">
@@ -518,7 +492,6 @@
     </div>
 
     <div class="rounded-3xl overflow-hidden border border-brand-100 shadow-xl shadow-brand-500/5 aspect-[16/9] bg-brand-50">
-      <!-- GHL-ben cseréld a Google Maps embed iframe src értékét a Google Cégem profil térkép linkjére -->
       <iframe
         src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d340843.5!2d19.50!3d47.65!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1shu!2shu!4v1700000000000"
         width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
@@ -566,68 +539,6 @@
   </div>
 </section>
 
-<!-- GOOGLE REVIEWS -->
-<section id="velemenyek" class="py-20 md:py-28 bg-brand-50">
-  <div class="max-w-7xl mx-auto px-4">
-    <div class="text-center max-w-2xl mx-auto mb-12">
-      <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full border border-brand-100 mb-4 text-sm">
-        <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.7-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.2 4.3-4.1 5.7l6.2 5.2C40.3 36.1 44 30.5 44 24c0-1.3-.1-2.7-.4-3.9z"/></svg>
-        <span class="font-semibold">Google értékelések</span>
-      </div>
-      <h2 class="font-display font-extrabold text-3xl md:text-5xl mb-3">Mit mondanak a megrendelők?</h2>
-      <p class="text-brand-ink/70">A Google Cégem profil élesítése után az itteni vélemények automatikusan megjelennek. Cserélje a widgetet a Google Reviews embed kódra.</p>
-    </div>
-
-    <!-- GHL-ben ezt a div-et cseréld a Google Reviews widget embed kódra (pl. Elfsight, Trustmary, Embed Google Reviews) -->
-    <div id="google-reviews-embed" class="mb-10">
-      <div class="grid md:grid-cols-3 gap-5">
-        <article class="bg-white p-6 rounded-2xl border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-11 h-11 rounded-full bg-gradient-to-br from-brand-300 to-brand-500 grid place-items-center text-white font-bold">KZ</div>
-            <div>
-              <div class="font-semibold text-sm">Kovács Zoltán</div>
-              <div class="text-xs text-brand-ink/60">Hatvan</div>
-            </div>
-            <div class="ml-auto text-yellow-500 text-sm">★★★★★</div>
-          </div>
-          <p class="text-sm text-brand-ink/75 italic">„Norbi 40 éves rutinja látszik a munkán. Tiszta, pontos, határidőre kész. Mindenkinek tudom ajánlani."</p>
-        </article>
-        <article class="bg-white p-6 rounded-2xl border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-11 h-11 rounded-full bg-gradient-to-br from-brand-300 to-brand-500 grid place-items-center text-white font-bold">SA</div>
-            <div>
-              <div class="font-semibold text-sm">Szabó Anna</div>
-              <div class="text-xs text-brand-ink/60">Gödöllő</div>
-            </div>
-            <div class="ml-auto text-yellow-500 text-sm">★★★★★</div>
-          </div>
-          <p class="text-sm text-brand-ink/75 italic">„Felmértük a lakást, megegyeztünk az árban, és pontosan azt kaptam, amit megbeszéltünk. Korrekt szakember."</p>
-        </article>
-        <article class="bg-white p-6 rounded-2xl border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-11 h-11 rounded-full bg-gradient-to-br from-brand-300 to-brand-500 grid place-items-center text-white font-bold">NP</div>
-            <div>
-              <div class="font-semibold text-sm">Nagy Péter</div>
-              <div class="text-xs text-brand-ink/60">Gyöngyös</div>
-            </div>
-            <div class="ml-auto text-yellow-500 text-sm">★★★★★</div>
-          </div>
-          <p class="text-sm text-brand-ink/75 italic">„Glettelés és festés egy hét alatt. Mindent letakart, takarítás után sem maradt nyom. Maximális elégedettség."</p>
-        </article>
-      </div>
-      <p class="text-xs text-brand-ink/50 text-center mt-4">A fenti vélemények a Google Cégem profil élesítéséig demó adatok. A profil élesítése után automatikusan frissülnek.</p>
-    </div>
-
-    <div class="text-center">
-      <a id="google-review-link" href="#" target="_blank" rel="noopener" class="cursor-pointer inline-flex items-center gap-2 bg-brand-ink hover:bg-black text-white font-semibold px-6 py-3.5 rounded-xl transition-colors">
-        <svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.7-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.2 4.3-4.1 5.7l6.2 5.2C40.3 36.1 44 30.5 44 24c0-1.3-.1-2.7-.4-3.9z"/></svg>
-        Értékelje a Google-ön
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- BLOG -->
 <section id="blog" class="py-20 md:py-28 bg-brand-50">
   <div class="max-w-7xl mx-auto px-4">
     <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
@@ -639,7 +550,6 @@
     </div>
 
     <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-      <!-- Post 1 -->
       <article class="bg-white rounded-2xl overflow-hidden border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
         <div class="aspect-[16/10] overflow-hidden bg-brand-100">
           <img src="images/blog-1-hatvan.jpg" alt="Festő Hatvan, kék fal és festett mennyezet" loading="lazy" class="w-full h-full object-cover">
@@ -652,7 +562,6 @@
         </div>
       </article>
 
-      <!-- Post 2 -->
       <article class="bg-white rounded-2xl overflow-hidden border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
         <div class="aspect-[16/10] overflow-hidden bg-brand-100">
           <img src="images/blog-2-gyongyos.jpg" alt="Festő Gyöngyös, lakásfelújítás munka közben" loading="lazy" class="w-full h-full object-cover">
@@ -665,7 +574,6 @@
         </div>
       </article>
 
-      <!-- Post 3 -->
       <article class="bg-white rounded-2xl overflow-hidden border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
         <div class="aspect-[16/10] overflow-hidden bg-brand-100">
           <img src="images/blog-3-budapest.jpg" alt="Festő Budapest, panel vagy téglalakás belső festés" loading="lazy" class="w-full h-full object-cover">
@@ -678,7 +586,6 @@
         </div>
       </article>
 
-      <!-- Post 4 -->
       <article class="bg-white rounded-2xl overflow-hidden border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
         <div class="aspect-[16/10] overflow-hidden bg-brand-100">
           <img src="images/blog-4-godollo.jpg" alt="Festő Gödöllő, családi ház felújítás munka közben" loading="lazy" class="w-full h-full object-cover">
@@ -691,7 +598,6 @@
         </div>
       </article>
 
-      <!-- Post 5 -->
       <article class="bg-white rounded-2xl overflow-hidden border border-brand-100 hover:shadow-xl hover:shadow-brand-500/10 transition-shadow">
         <div class="aspect-[16/10] overflow-hidden bg-brand-100">
           <img src="images/blog-5-aszod.jpg" alt="Festő Aszód, régi falak felújítása munka közben" loading="lazy" class="w-full h-full object-cover">
@@ -704,7 +610,6 @@
         </div>
       </article>
 
-      <!-- Post 6 -->
       <article class="bg-brand-ink text-white rounded-2xl overflow-hidden">
         <div class="p-6 h-full flex flex-col justify-between min-h-[280px]">
           <div>
@@ -721,7 +626,6 @@
   </div>
 </section>
 
-<!-- FAQ -->
 <section class="py-20 md:py-24">
   <div class="max-w-3xl mx-auto px-4">
     <div class="text-center mb-12">
@@ -773,7 +677,6 @@
   </div>
 </section>
 
-<!-- BIG CTA -->
 <section class="py-16 bg-brand-ink text-white">
   <div class="max-w-5xl mx-auto px-4 text-center">
     <h2 class="font-display font-extrabold text-3xl md:text-5xl mb-4">Készen áll az új falakra?</h2>
@@ -785,7 +688,6 @@
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer id="kapcsolat" class="bg-[#120D0A] text-white/80 py-14">
   <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-10">
     <div class="md:col-span-2">
@@ -808,7 +710,6 @@
       <ul class="space-y-2 text-sm">
         <li><a href="#szolgaltatasok" class="hover:text-brand-300">Szolgáltatások</a></li>
         <li><a href="#galeria" class="hover:text-brand-300">Galéria</a></li>
-        <li><a href="#velemenyek" class="hover:text-brand-300">Vélemények</a></li>
         <li><a href="#blog" class="hover:text-brand-300">Blog</a></li>
         <li><a href="#foglalas" class="hover:text-brand-300">Időpontfoglalás</a></li>
         <li><a href="adatkezeles.html" class="hover:text-brand-300">Adatkezelési tájékoztató</a></li>
@@ -823,7 +724,6 @@
   </div>
 </footer>
 
-<!-- SERVICE MODALS (SEO + AEO optimalizált tartalom) -->
 <div id="modal-root" class="hidden fixed inset-0 z-[70]" role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="absolute inset-0 bg-brand-ink/70 backdrop-blur-sm" data-close></div>
   <div class="relative z-10 max-w-3xl mx-4 md:mx-auto mt-8 md:mt-20 mb-8 md:mb-10 bg-white rounded-3xl shadow-2xl max-h-[88vh] md:max-h-[85vh] overflow-y-auto">
@@ -834,7 +734,6 @@
   </div>
 </div>
 
-<!-- Modal content templates: a tartalom a DOM-ban van, így a Google indexeli -->
 <template id="modal-belso">
   <article itemscope itemtype="https://schema.org/Service">
     <div class="flex items-center gap-2 mb-3">
@@ -1069,9 +968,7 @@
   </article>
 </template>
 
-<!-- BLOG MODALS (SEO + AEO optimalizált, helyi városokkal) -->
 
-<!-- LIGHTBOX a galéria képekhez -->
 <div id="lightbox" class="hidden fixed inset-0 z-[80]" role="dialog" aria-modal="true" aria-label="Kép nagy nézetben">
   <div class="absolute inset-0 bg-brand-ink/90 backdrop-blur-sm" data-lb-close></div>
   <button type="button" data-lb-close aria-label="Bezárás" class="cursor-pointer absolute top-4 right-4 md:top-6 md:right-6 w-12 h-12 grid place-items-center rounded-full bg-white hover:bg-brand-50 text-brand-ink shadow-xl z-10 transition-colors">
@@ -1083,7 +980,6 @@
   </div>
 </div>
 
-<!-- COOKIE CONSENT BANNER -->
 <div id="cookie-banner" class="hidden fixed bottom-0 left-0 right-0 z-[60] p-3 md:p-5" role="dialog" aria-live="polite" aria-label="Süti beállítások">
   <div class="max-w-4xl mx-auto bg-white border border-brand-100 rounded-2xl shadow-2xl p-5 md:p-6 flex flex-col md:flex-row items-start md:items-center gap-4">
     <div class="flex-shrink-0 w-12 h-12 rounded-xl bg-brand-100 grid place-items-center text-brand-600">
@@ -1104,7 +1000,6 @@
   </div>
 </div>
 
-<!-- FLOATING CALL BUTTON (mobile) -->
 <a href="tel:+36702395748" class="fixed bottom-4 right-4 md:hidden cursor-pointer bg-brand-500 hover:bg-brand-600 text-white font-bold px-5 py-4 rounded-full shadow-2xl shadow-brand-500/40 flex items-center gap-2 z-50 transition-colors">
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
   HÍVÁS MOST
@@ -1112,15 +1007,11 @@
 
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
-
-  // SERVICE MODALS
   (function(){
     const root = document.getElementById('modal-root');
     const content = document.getElementById('modal-content');
     if(!root || !content) return;
-
     let lastFocus = null;
-
     function open(id){
       const tpl = document.getElementById(id);
       if(!tpl) return;
@@ -1138,7 +1029,6 @@
       document.body.style.overflow = '';
       if(lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
     }
-
     document.querySelectorAll('[data-modal]').forEach(function(btn){
       btn.addEventListener('click', function(){ open(btn.getAttribute('data-modal')); });
     });
@@ -1149,16 +1039,12 @@
       if(e.key === 'Escape' && !root.classList.contains('hidden')) close();
     });
   })();
-
-  // LIGHTBOX (galéria nagyítás)
   (function(){
     const lb = document.getElementById('lightbox');
     const img = document.getElementById('lightbox-img');
     const cap = document.getElementById('lightbox-caption');
     if(!lb || !img) return;
-
     let lastFocus = null;
-
     function open(src, caption, alt){
       img.src = src;
       img.alt = alt || '';
@@ -1175,7 +1061,6 @@
       document.body.style.overflow = '';
       if(lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
     }
-
     document.querySelectorAll('[data-lightbox]').forEach(function(btn){
       btn.addEventListener('click', function(){
         const src = btn.getAttribute('data-lightbox');
@@ -1191,21 +1076,17 @@
       if(e.key === 'Escape' && !lb.classList.contains('hidden')) close();
     });
   })();
-
-  // COOKIE CONSENT (egyszerű localStorage alapú, GDPR baseline)
   (function(){
     const KEY = 'sn_cookie_consent_v1';
     const banner = document.getElementById('cookie-banner');
     const acceptBtn = document.getElementById('cookie-accept');
     const declineBtn = document.getElementById('cookie-decline');
     const manageLink = document.getElementById('cookie-manage');
-
     function showBanner(){ if(banner){ banner.classList.remove('hidden'); } }
     function hideBanner(){ if(banner){ banner.classList.add('hidden'); } }
     function setConsent(value){
       try { localStorage.setItem(KEY, JSON.stringify({choice:value, ts:Date.now()})); } catch(e){}
       hideBanner();
-      // GHL: ide jön majd az analytics/marketing scriptek feltételes betöltése
       if(value === 'all' && typeof window.loadOptionalScripts === 'function'){
         window.loadOptionalScripts();
       }
@@ -1213,7 +1094,6 @@
     let stored = null;
     try { stored = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){}
     if(!stored){ showBanner(); }
-
     if(acceptBtn) acceptBtn.addEventListener('click', function(){ setConsent('all'); });
     if(declineBtn) declineBtn.addEventListener('click', function(){ setConsent('necessary'); });
     if(manageLink) manageLink.addEventListener('click', function(e){
@@ -1224,5 +1104,25 @@
   })();
 </script>
 
+<script>
+(function(){
+  var f = document.getElementById('ajanlat-urlap');
+  if (!f) return;
+  var CIM = 'lidocont@gmail.com';
+  f.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (f.checkValidity && !f.checkValidity()) { if (f.reportValidity) f.reportValidity(); return; }
+    var v = function(n){ var el = f.elements[n]; return el ? String(el.value || '').trim() : ''; };
+    var sorok = ['Név: ' + v('nev'), 'Telefonszám: ' + v('tel'), 'E-mail: ' + v('email'),
+                 'Település: ' + v('varos'), 'Munka: ' + v('szolg'), '', v('uzenet')];
+    var a = document.createElement('a');
+    a.href = 'mailto:' + CIM + '?subject=' + encodeURIComponent('Árajánlat kérés, ' + v('nev')) +
+             '&body=' + encodeURIComponent(sorok.join('\n'));
+    document.body.appendChild(a); a.click(); a.remove();
+    var k = document.getElementById('urlap-kesz');
+    if (k) k.hidden = false;
+  });
+})();
+</script>
 </body>
 </html>
